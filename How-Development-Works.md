@@ -19,7 +19,7 @@ Every change goes through the same six steps. The times below are typical for a 
 
 The analyst and developers are on Odoo's team.
 
-If a test finds a problem, the developer fixes it and the fix is tested again. If the change is not approved by the end of the test week, it moves to the next release. A problem can also send the change back several steps. For example, a change that passed code review and the analyst's test can go back to step 1 if the customer's testing shows that the requirements need to be analysed again.
+If a test finds a problem, the developer fixes it and the fix is tested again. If the change is not approved by the end of the test week, it moves to the next release. A problem can also send the change back several steps. For example, a change that passed code review and the analyst's test can go back to step 1 if the customer's testing shows that the requirements need to be analyzed again.
 
 ## Example: a 60-hour change
 

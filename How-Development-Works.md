@@ -104,6 +104,7 @@ Adding developers also does not shorten review, testing or the wait for the rele
 Several steps depend on your team. Work stops while we wait for a requirement, an answer or a test result, so the speed of these steps sets how soon a change can go live.
 
 - Describe the change completely in the request: what it must do, who will use it and how you will check that it works. Include anything related you expect to change with it, such as a report or an email.
+- Describe what the system should do in unusual situations as well as in the normal case. For example, if you ask for an invoice to be sent automatically when a sales order is confirmed, say what should happen if the customer has no email address, if the invoice cannot be created, or if the order is cancelled before the invoice is sent. Settling these cases at the start avoids questions and rework during development.
 - Answer our questions and emails within one to two working days.
 - Once development has started, send new ideas as a new request instead of changing the current one.
 - During the test week, test your full daily processes from start to finish, not only the screen that changed.

@@ -2,11 +2,24 @@ _By Nicholas Kosinski_
 
 ## Estimated hours and the go-live date
 
-A change estimated at 60 hours usually goes live 4 to 6 weeks after it is approved. The 60 hours are the time Odoo's team spends working on the change. They do not count the days the change spends waiting: for answers, for code review, for the test week and for the release date. Each step has its own queue, and the task waits until someone is free to pick it up. For example, a change to a sensitive technical area needs a review by a senior developer, and that review can take about 3 days to start, depending on the senior developer's availability.
+A change estimated at 60 hours usually goes live 4 to 6 weeks after it is approved.
+
+The 60 hours are the time Odoo's team spends working on the change. They do not count the days the change spends waiting for answers, code review, the test week and the release date.
+
+Each step has its own queue, and a task waits until someone is free to pick it up. For example, a change to a sensitive technical area needs a review by a senior developer, which can take about 3 days to start, depending on availability.
+
+## What each estimate tells you
+
+Every estimate gives you two numbers:
+
+- **Hours:** the time Odoo's team spends working on the change. This is what you pay for.
+- **Release date:** the date the change is planned to go live.
+
+If the release date changes, we will tell you the new date and the reason in the task.
 
 ## The steps every change goes through
 
-Every change goes through the same six steps. The times below are typical for a 60-hour change, in working days. A critical fix for a problem in the live system can be released outside the schedule, but it is still reviewed and tested.
+Every change goes through the same six steps. The times below are typical for a 60-hour change, in working days.
 
 Click or tap a step to see what happens in it.
 
@@ -60,7 +73,7 @@ If a test finds a problem, the developer fixes it and the fix is tested again. I
 
 Odoo's 60 hours of work are spread across these steps. Much of the calendar time is spent waiting between them. In this example the change goes live six weeks after it is approved. Six weeks is 30 working days, at 5 working days a week.
 
-## What makes a change go live sooner
+## What speeds a change up
 
 - The request is complete and clear before work starts, so no questions come up during development.
 - The change affects one area, such as a report or a single screen, and does not touch other processes.
@@ -69,7 +82,7 @@ Odoo's 60 hours of work are spread across these steps. Much of the calendar time
 - Testing finds no problems, so nothing goes back for rework.
 - The change is a critical fix for a problem in the live system. It is released outside the schedule, but it is still reviewed and tested.
 
-## What makes a change take longer
+## What slows a change down
 
 - Questions come up during development and the work stops until they are answered.
 - The request changes after work has started. Even a small change in what is wanted can mean redoing work already finished.
@@ -85,15 +98,6 @@ Odoo's 60 hours of work are spread across these steps. Much of the calendar time
 Most of a change has to be built in order, because each part depends on the one before it. Two developers cannot write the same piece at once. A developer new to the change also needs time to learn how it works before they can help.
 
 Adding developers also does not shorten review, testing or the wait for the release date.
-
-## What each estimate tells you
-
-Every estimate gives you two numbers:
-
-- **Hours:** the time Odoo's team spends working on the change. This is what you pay for.
-- **Release date:** the date the change is planned to go live.
-
-If the release date changes, we will tell you the new date and the reason in the task.
 
 ## How you can help a change go live sooner
 

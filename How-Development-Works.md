@@ -10,7 +10,7 @@ Every change goes through the same six steps. The times below are typical for a 
 
 | Step | Who | Typical&nbsp;time | What happens |
 |---|---|---|---|
-| **1.&nbsp;Agree&nbsp;the&nbsp;requirements** | Customer&nbsp;and&nbsp;analyst | 2&nbsp;to&nbsp;5&nbsp;days | The analyst writes down what the change must do and how it will be tested. The customer confirms this in writing. Questions are answered here. |
+| **1.&nbsp;Agree&nbsp;the&nbsp;requirements** | Customer&nbsp;and&nbsp;analyst | 2&nbsp;to&nbsp;5&nbsp;days | The analyst writes down what the change must do and how it will be tested. The customer confirms this in writing. Questions are answered here. It is important to be thorough at this step and consider all edge cases, the unusual situations the change must also handle, such as a return, a partial delivery or a missing field. |
 | **2.&nbsp;Development** | Developer | 1&nbsp;to&nbsp;2&nbsp;weeks | The developer writes the change and the automated tests that check it. |
 | **3.&nbsp;Code&nbsp;review** | Developers | 1&nbsp;to&nbsp;3&nbsp;days | A second developer checks the work, including its effect on speed and on other parts of the system. Anything found is fixed. |
 | **4.&nbsp;Functional&nbsp;test** | Analyst | 1&nbsp;to&nbsp;2&nbsp;days | The analyst tests the change against the written requirements and records the result in the task. |

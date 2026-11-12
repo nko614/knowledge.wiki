@@ -8,7 +8,7 @@ A change estimated at 60 hours usually goes live 4 to 6 weeks after it is approv
 
 Every change goes through the same six steps. The times below are typical for a 60-hour change, in working days. A critical fix for a problem in the live system can be released outside the schedule, but it is still reviewed and tested.
 
-Click a step to see what happens in it.
+Click or tap a step to see what happens in it.
 
 <details>
 <summary><b>1. Agree the requirements</b> · Customer and Odoo analyst · 2 to 5 days</summary>

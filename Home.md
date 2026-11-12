@@ -1,3 +1,3 @@
 # Knowledge
 
-- [How Development Works: From Request to Live](How-Development-Works)
+- [Development Lifecycle: From Request to Go-Live](Development-Lifecycle:-From-Request-to-Go‐Live)

@@ -8,16 +8,49 @@ A change estimated at 60 hours usually goes live 4 to 6 weeks after it is approv
 
 Every change goes through the same six steps. The times below are typical for a 60-hour change, in working days. A critical fix for a problem in the live system can be released outside the schedule, but it is still reviewed and tested.
 
-| Step | Who | Typical&nbsp;time | What happens |
-|---|---|---|---|
-| **1.&nbsp;Agree&nbsp;the&nbsp;requirements** | Customer&nbsp;and&nbsp;analyst | 2&nbsp;to&nbsp;5&nbsp;days | The analyst writes down what the change must do and how it will be tested. The customer confirms this in writing. Questions are answered here. A developer may be needed to confirm or refine the requirements. It is important to be thorough at this step and consider all edge cases, the unusual situations the change must also handle, such as a return, a partial delivery or a missing field. |
-| **2.&nbsp;Development** | Developer | 2&nbsp;to&nbsp;3&nbsp;weeks | The developer writes the change and the automated tests that check it. The developer and the analyst often go back and forth during this step, and sometimes questions go to the customer. |
-| **3.&nbsp;Code&nbsp;review** | Developers | 1&nbsp;to&nbsp;3&nbsp;days | A second developer checks the work, including its effect on speed and on other parts of the system. Anything found is fixed. |
-| **4.&nbsp;Functional&nbsp;test** | Analyst | 1&nbsp;to&nbsp;2&nbsp;days | The analyst tests the change against the written requirements and records the result in the task. |
-| **5.&nbsp;Test&nbsp;week** | Odoo&nbsp;and&nbsp;customer | 1&nbsp;week | The change waits for the next test week. It is then added to pre-production, a copy of the live system used for testing, together with the other changes for the same release. Odoo tests the full end-to-end flows, the customer tests their daily processes, and the customer approves the release. |
-| **6.&nbsp;Release** | Odoo | Release&nbsp;day | The change goes to production on the scheduled release date. Odoo then checks the main flows in the live system. |
+Click a step to see what happens in it.
 
-The analyst and developers are on Odoo's team.
+<details>
+<summary><b>1. Agree the requirements</b> · Customer and Odoo analyst · 2 to 5 days</summary>
+
+The analyst writes down what the change must do and how it will be tested. The customer confirms this in writing. Questions are answered here. A developer may be needed to confirm or refine the requirements. It is important to be thorough at this step and consider all edge cases, the unusual situations the change must also handle, such as a return, a partial delivery or a missing field.
+
+</details>
+
+<details>
+<summary><b>2. Development</b> · Odoo developer · 2 to 3 weeks</summary>
+
+The developer writes the change and the automated tests that check it. The developer and the analyst often go back and forth during this step, and sometimes questions go to the customer.
+
+</details>
+
+<details>
+<summary><b>3. Code review</b> · Odoo developers · 1 to 3 days</summary>
+
+A second developer checks the work, including its effect on speed and on other parts of the system. Anything found is fixed.
+
+</details>
+
+<details>
+<summary><b>4. Functional test</b> · Odoo analyst · 1 to 2 days</summary>
+
+The analyst tests the change against the written requirements and records the result in the task.
+
+</details>
+
+<details>
+<summary><b>5. Test week</b> · Odoo and customer · 1 week</summary>
+
+The change waits for the next test week. It is then added to pre-production, a copy of the live system used for testing, together with the other changes for the same release. Odoo tests the full end-to-end flows, the customer tests their daily processes, and the customer approves the release.
+
+</details>
+
+<details>
+<summary><b>6. Release</b> · Odoo · Release day</summary>
+
+The change goes to production on the scheduled release date. Odoo then checks the main flows in the live system.
+
+</details>
 
 If a test finds a problem, the developer fixes it and the fix is tested again. If the change is not approved by the end of the test week, it moves to the next release. A problem can also send the change back several steps. For example, a change that passed code review and the analyst's test can go back to step 1 if the customer's testing shows that the requirements need to be analyzed again.
 

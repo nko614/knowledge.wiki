@@ -2,7 +2,7 @@ _By Nicholas Kosinski_
 
 ## Estimated hours and the go-live date
 
-A change estimated at 60 hours usually goes live 4 to 6 weeks after it is approved. The 60 hours are the time Odoo's team spends working on the change. They do not count the days the change spends waiting: for answers, for code review, for the test week and for the release date. Each step has its own queue, and the task waits until someone is free to pick it up. For example, a change to a sensitive technical area needs a review by a senior developer, and that review can take about 3 days to start.
+A change estimated at 60 hours usually goes live 4 to 6 weeks after it is approved. The 60 hours are the time Odoo's team spends working on the change. They do not count the days the change spends waiting: for answers, for code review, for the test week and for the release date. Each step has its own queue, and the task waits until someone is free to pick it up. For example, a change to a sensitive technical area needs a review by a senior developer, and that review can take about 3 days to start, depending on the senior developer's availability.
 
 ## The steps every change goes through
 

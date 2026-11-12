@@ -23,10 +23,7 @@ If a test finds a problem, the developer fixes it and the fix is tested again. I
 
 ## Example: a 60-hour change
 
-<picture>
-  <source media="(min-width: 768px)" srcset="https://raw.githubusercontent.com/wiki/nko614/knowledge/images/timeline-wide.svg">
-  <img src="https://raw.githubusercontent.com/wiki/nko614/knowledge/images/timeline.svg" alt="A 60-hour change goes live 6 weeks after approval">
-</picture>
+![A 60-hour change goes live 6 weeks after approval](images/timeline.svg)
 
 Odoo's 60 hours of work are spread across these steps. Much of the calendar time is spent waiting between them. In this example the change goes live six weeks after it is approved. Six weeks is 30 working days, at 5 working days a week.
 

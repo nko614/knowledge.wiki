@@ -11,7 +11,7 @@ Every change goes through the same six steps. The times below are typical for a 
 Click or tap a step to see what happens in it.
 
 <details>
-<summary><b>1. Agree the requirements</b> · Customer and Odoo analyst · 2 to 5 days</summary>
+<summary><b>1. Requirements analysis</b> · Customer and Odoo analyst · 2 to 5 days</summary>
 
 The analyst writes down what the change must do and how it will be tested. The customer confirms this in writing. Questions are answered here. A developer may be needed to confirm or refine the requirements. It is important to be thorough at this step and consider all edge cases, the unusual situations the change must also handle, such as a return, a partial delivery or a missing field.
 

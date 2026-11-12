@@ -2,7 +2,7 @@ _By Nicholas Kosinski_
 
 ## Estimated hours and the go-live date
 
-A change estimated at 60 hours usually goes live 3 to 6 weeks after it is approved. The 60 hours are the time Odoo's team spends working on the change. They do not count the days the change spends waiting: for answers, for the test week and for the release date.
+A change estimated at 60 hours usually goes live 4 to 6 weeks after it is approved. The 60 hours are the time Odoo's team spends working on the change. They do not count the days the change spends waiting: for answers, for code review, for the test week and for the release date. Each step has its own queue, and the task waits until someone is free to pick it up. For example, a change to a sensitive technical area needs a review by a senior developer, and that review can take about 3 days to start.
 
 ## The steps every change goes through
 
@@ -10,8 +10,8 @@ Every change goes through the same six steps. The times below are typical for a 
 
 | Step | Who | Typical&nbsp;time | What happens |
 |---|---|---|---|
-| **1.&nbsp;Agree&nbsp;the&nbsp;requirements** | Customer&nbsp;and&nbsp;analyst | 2&nbsp;to&nbsp;5&nbsp;days | The analyst writes down what the change must do and how it will be tested. The customer confirms this in writing. Questions are answered here. It is important to be thorough at this step and consider all edge cases, the unusual situations the change must also handle, such as a return, a partial delivery or a missing field. |
-| **2.&nbsp;Development** | Developer | 1&nbsp;to&nbsp;2&nbsp;weeks | The developer writes the change and the automated tests that check it. |
+| **1.&nbsp;Agree&nbsp;the&nbsp;requirements** | Customer&nbsp;and&nbsp;analyst | 2&nbsp;to&nbsp;5&nbsp;days | The analyst writes down what the change must do and how it will be tested. The customer confirms this in writing. Questions are answered here. A developer may be needed to confirm or refine the requirements. It is important to be thorough at this step and consider all edge cases, the unusual situations the change must also handle, such as a return, a partial delivery or a missing field. |
+| **2.&nbsp;Development** | Developer | 2&nbsp;to&nbsp;3&nbsp;weeks | The developer writes the change and the automated tests that check it. The developer and the analyst often go back and forth during this step, and sometimes questions go to the customer. |
 | **3.&nbsp;Code&nbsp;review** | Developers | 1&nbsp;to&nbsp;3&nbsp;days | A second developer checks the work, including its effect on speed and on other parts of the system. Anything found is fixed. |
 | **4.&nbsp;Functional&nbsp;test** | Analyst | 1&nbsp;to&nbsp;2&nbsp;days | The analyst tests the change against the written requirements and records the result in the task. |
 | **5.&nbsp;Test&nbsp;week** | Odoo&nbsp;and&nbsp;customer | 1&nbsp;week | The change waits for the next test week. It is then added to pre-production, a copy of the live system used for testing, together with the other changes for the same release. Odoo tests the full end-to-end flows, the customer tests their daily processes, and the customer approves the release. |
@@ -19,13 +19,13 @@ Every change goes through the same six steps. The times below are typical for a 
 
 The analyst and developers are on Odoo's team.
 
-If a test finds a problem, the developer fixes it and the fix is tested again. If the change is not approved by the end of the test week, it moves to the next release.
+If a test finds a problem, the developer fixes it and the fix is tested again. If the change is not approved by the end of the test week, it moves to the next release. A problem can also send the change back several steps. For example, a change that passed code review and the analyst's test can go back to step 1 if the customer's testing shows that the requirements need to be analysed again.
 
 ## Example: a 60-hour change
 
 ![A 60-hour change goes live 6 weeks after approval](images/timeline.svg)
 
-Odoo's 60 hours of work are spread across these steps. Much of the calendar time is spent waiting between them. In this example the change is approved on day 0 and goes live on working day 30, six weeks later.
+Odoo's 60 hours of work are spread across these steps. Much of the calendar time is spent waiting between them. In this example the change goes live six weeks after it is approved. Six weeks is 30 working days, at 5 working days a week.
 
 ## What makes a change go live sooner
 
@@ -34,6 +34,7 @@ Odoo's 60 hours of work are spread across these steps. Much of the calendar time
 - A developer is free to start right away and can work on it without interruption.
 - Development finishes just before a test week starts, so the change does not wait long for testing.
 - Testing finds no problems, so nothing goes back for rework.
+- The change is a critical fix for a problem in the live system. It is released outside the schedule, but it is still reviewed and tested.
 
 ## What makes a change take longer
 

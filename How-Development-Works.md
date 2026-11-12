@@ -10,12 +10,12 @@ Every change goes through the same six steps. The times below are typical for a 
 
 | Step | What happens |
 |---|---|
-| **1.&nbsp;Agree&nbsp;the&nbsp;requirements**<br>Who: Customer&nbsp;and&nbsp;Odoo&nbsp;analyst<br>Time: 2&nbsp;to&nbsp;5&nbsp;days | The analyst writes down what the change must do and how it will be tested. The customer confirms this in writing. Questions are answered here. |
-| **2.&nbsp;Development**<br>Who: Odoo&nbsp;developer<br>Time: 1&nbsp;to&nbsp;2&nbsp;weeks | The developer writes the change and the automated tests that check it. |
-| **3.&nbsp;Code&nbsp;review**<br>Who: Odoo&nbsp;developers<br>Time: 1&nbsp;to&nbsp;3&nbsp;days | A second developer checks the work, including its effect on speed and on other parts of the system. Anything found is fixed. |
-| **4.&nbsp;Functional&nbsp;test**<br>Who: Odoo&nbsp;analyst<br>Time: 1&nbsp;to&nbsp;2&nbsp;days | The analyst tests the change against the written requirements and records the result in the task. |
-| **5.&nbsp;Test&nbsp;week**<br>Who: Odoo&nbsp;and&nbsp;customer<br>Time: 1&nbsp;week | The change waits for the next test week. It is then added to pre-production, a copy of the live system used for testing, together with the other changes for the same release. Odoo tests the full end-to-end flows, the customer tests their daily processes, and the customer approves the release. |
-| **6.&nbsp;Release**<br>Who: Odoo<br>Time: Release&nbsp;day | The change goes to production on the scheduled release date. Odoo then checks the main flows in the live system. |
+| **1.&nbsp;Agree&nbsp;the&nbsp;requirements**<br>Who:&nbsp;Customer&nbsp;and&nbsp;Odoo&nbsp;analyst<br>Time:&nbsp;2&nbsp;to&nbsp;5&nbsp;days | The analyst writes down what the change must do and how it will be tested. The customer confirms this in writing. Questions are answered here. |
+| **2.&nbsp;Development**<br>Who:&nbsp;Odoo&nbsp;developer<br>Time:&nbsp;1&nbsp;to&nbsp;2&nbsp;weeks | The developer writes the change and the automated tests that check it. |
+| **3.&nbsp;Code&nbsp;review**<br>Who:&nbsp;Odoo&nbsp;developers<br>Time:&nbsp;1&nbsp;to&nbsp;3&nbsp;days | A second developer checks the work, including its effect on speed and on other parts of the system. Anything found is fixed. |
+| **4.&nbsp;Functional&nbsp;test**<br>Who:&nbsp;Odoo&nbsp;analyst<br>Time:&nbsp;1&nbsp;to&nbsp;2&nbsp;days | The analyst tests the change against the written requirements and records the result in the task. |
+| **5.&nbsp;Test&nbsp;week**<br>Who:&nbsp;Odoo&nbsp;and&nbsp;customer<br>Time:&nbsp;1&nbsp;week | The change waits for the next test week. It is then added to pre-production, a copy of the live system used for testing, together with the other changes for the same release. Odoo tests the full end-to-end flows, the customer tests their daily processes, and the customer approves the release. |
+| **6.&nbsp;Release**<br>Who:&nbsp;Odoo<br>Time:&nbsp;Release&nbsp;day | The change goes to production on the scheduled release date. Odoo then checks the main flows in the live system. |
 
 If a test finds a problem, the developer fixes it and the fix is tested again. If the change is not approved by the end of the test week, it moves to the next release.
 
